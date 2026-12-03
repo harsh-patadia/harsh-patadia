@@ -30,11 +30,11 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 
 *This section rewrites itself every morning. No human touches it.*
 
+- [Flu symptoms - The 1–4 day window to watch after exposure](https://www.healthsucks.com/flu-symptoms-start-after-exposure-contagious)
 - [Looksmaxxing - PSL Slang, Safe Habits and Red Flags](https://www.healthsucks.com/what-is-looksmaxxing-safe-softmaxxing-guide)
 - [Hardmaxxing - bone smashing and surgical trade-offs](https://www.healthsucks.com/hardmaxxing-risks-jaw-surgery-costs)
-- [Ibuprofen 800mg recall - How to check your pharmacy vial](https://www.healthsucks.com/ibuprofen-800mg-recall-lot-gs069303-aluminum)
 
-*Last synced: 01 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 03 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
