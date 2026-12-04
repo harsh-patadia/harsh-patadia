@@ -34,7 +34,7 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 - [Looksmaxxing - PSL Slang, Safe Habits and Red Flags](https://www.healthsucks.com/what-is-looksmaxxing-safe-softmaxxing-guide)
 - [Hardmaxxing - bone smashing and surgical trade-offs](https://www.healthsucks.com/hardmaxxing-risks-jaw-surgery-costs)
 
-*Last synced: 03 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 04 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
