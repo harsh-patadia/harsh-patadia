@@ -34,7 +34,7 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 - [Swine Flu (H1N1) Symptoms, Spread and Recovery](https://www.healthsucks.com/h1n1-swine-flu-symptoms-spread-doctor)
 - [Is It a Cold or the Flu? How to Tell, Plus COVID and RSV](https://www.healthsucks.com/is-it-a-cold-or-the-flu-symptoms-tests)
 
-*Last synced: 05 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 06 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
