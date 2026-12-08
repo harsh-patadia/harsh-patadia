@@ -34,7 +34,7 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 - [Mediterranean Diet for Beginners: 4-Week Start | what is mediterranean diet explained in simpler terms](https://www.healthsucks.com/start-mediterranean-diet-what-to-eat-how-much)
 - [16:8 Intermittent Fasting: Benefits and Plan](https://www.healthsucks.com/16-8-intermittent-fasting-benefits-guide)
 
-*Last synced: 07 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 08 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
