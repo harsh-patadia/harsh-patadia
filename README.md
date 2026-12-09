@@ -30,11 +30,11 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 
 *This section rewrites itself every morning. No human touches it.*
 
-- [Sustainable Weight Loss: A Plan That Lasts](https://www.healthsucks.com/best-healthy-sustainable-weight-loss)
-- [Mediterranean Diet for Beginners: 4-Week Start | what is mediterranean diet explained in simpler terms](https://www.healthsucks.com/start-mediterranean-diet-what-to-eat-how-much)
+- [Is It a Cold or the Flu? How to Tell, Plus COVID and RSV](https://www.healthsucks.com/is-it-a-cold-or-the-flu-symptoms-tests)
+- [Common Cold Symptoms: What They Look Like, How Long They Last, and When It&#x27;s Not Just a Cold](https://www.healthsucks.com/common-cold-symptoms-signs-when-to-see-doctor)
 - [16:8 Intermittent Fasting: Benefits and Plan](https://www.healthsucks.com/16-8-intermittent-fasting-benefits-guide)
 
-*Last synced: 08 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 09 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
