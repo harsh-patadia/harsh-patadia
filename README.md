@@ -31,10 +31,10 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 *This section rewrites itself every morning. No human touches it.*
 
 - [Is It a Cold or the Flu? How to Tell, Plus COVID and RSV](https://www.healthsucks.com/is-it-a-cold-or-the-flu-symptoms-tests)
-- [Common Cold Symptoms: What They Look Like, How Long They Last, and When It&#x27;s Not Just a Cold](https://www.healthsucks.com/common-cold-symptoms-signs-when-to-see-doctor)
-- [16:8 Intermittent Fasting: Benefits and Plan](https://www.healthsucks.com/16-8-intermittent-fasting-benefits-guide)
+- [Flu symptoms - The 1–4 day window to watch after exposure](https://www.healthsucks.com/flu-symptoms-start-after-exposure-contagious)
+- [Perijove COVID Symptoms: Signs of the New PJ.2.1 Variant](https://www.healthsucks.com/perijove-covid-symptoms-pj21-new-variant)
 
-*Last synced: 09 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 10 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
