@@ -30,11 +30,11 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 
 *This section rewrites itself every morning. No human touches it.*
 
+- [Improve Intimacy and Sex Life in a Relationship](https://www.healthsucks.com/improve-intimacy-sex-life-relationship)
+- [He Finishes Too Fast, Loses His Erection or Has Low Sex Drive? How To Help Him](https://www.healthsucks.com/he-finishes-too-fast-loses-erection-low-sex-drive-help-him)
 - [Is It a Cold or the Flu? How to Tell, Plus COVID and RSV](https://www.healthsucks.com/is-it-a-cold-or-the-flu-symptoms-tests)
-- [Flu symptoms - The 1–4 day window to watch after exposure](https://www.healthsucks.com/flu-symptoms-start-after-exposure-contagious)
-- [Perijove COVID Symptoms: Signs of the New PJ.2.1 Variant](https://www.healthsucks.com/perijove-covid-symptoms-pj21-new-variant)
 
-*Last synced: 10 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 11 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
