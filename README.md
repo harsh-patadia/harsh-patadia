@@ -30,11 +30,11 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 
 *This section rewrites itself every morning. No human touches it.*
 
-- [Magnesium Glycinate vs Citrate: Which Should You Take?](https://www.healthsucks.com/magnesium-glycinate-vs-citrate)
-- [How Much Magnesium Should You Take Per Day?](https://www.healthsucks.com/how-much-magnesium-should-you-take-per-day)
-- [Magnesium for Sleep: Does It Actually Work?](https://www.healthsucks.com/magnesium-for-sleep)
+- [Is It a Cold or the Flu? How to Tell, Plus COVID and RSV](https://www.healthsucks.com/is-it-a-cold-or-the-flu-symptoms-tests)
+- [Perijove COVID Symptoms: Signs of the New PJ.2.1 Variant](https://www.healthsucks.com/perijove-covid-symptoms-pj21-new-variant)
+- [Covid Symptoms in 2026: How They Start, How Long They Last, and When to Test](https://www.healthsucks.com/covid-symptoms-in-2026-how-they-start-how-long-they-last-and-when-to-test)
 
-*Last synced: 13 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 15 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
