@@ -34,7 +34,7 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 - [Perijove COVID Symptoms: Signs of the New PJ.2.1 Variant](https://www.healthsucks.com/perijove-covid-symptoms-pj21-new-variant)
 - [Covid Symptoms in 2026: How They Start, How Long They Last, and When to Test](https://www.healthsucks.com/covid-symptoms-in-2026-how-they-start-how-long-they-last-and-when-to-test)
 
-*Last synced: 17 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 18 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
