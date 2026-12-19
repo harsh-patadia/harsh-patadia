@@ -30,11 +30,11 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 
 *This section rewrites itself every morning. No human touches it.*
 
-- [Is It a Cold or the Flu? How to Tell, Plus COVID and RSV](https://www.healthsucks.com/is-it-a-cold-or-the-flu-symptoms-tests)
-- [Perijove COVID Symptoms: Signs of the New PJ.2.1 Variant](https://www.healthsucks.com/perijove-covid-symptoms-pj21-new-variant)
-- [Covid Symptoms in 2026: How They Start, How Long They Last, and When to Test](https://www.healthsucks.com/covid-symptoms-in-2026-how-they-start-how-long-they-last-and-when-to-test)
+- [Covid Vaccine in 2026 and Who Should Get the Covid Shot](https://www.healthsucks.com/covid-vaccine-in-2026-who-should-get-the-covid-shot-and-what-side-effects-are-normal)
+- [Covid vs Flu Symptoms in 2026 and How to Tell Which One You Have](https://www.healthsucks.com/covid-vs-flu-symptoms-in-2026-how-to-tell-which-one-you-have)
+- [Magnesium Gummies vs Capsules, Which Is Worth It?](https://www.healthsucks.com/are-magnesium-gummies-worth-it-or-are-magnesium-capsules-better)
 
-*Last synced: 18 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 19 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
