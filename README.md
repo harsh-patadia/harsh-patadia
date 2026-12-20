@@ -30,11 +30,11 @@ You're ❌. The bot is ⭕ and plays perfect tic-tac-toe — it has literally ne
 
 *This section rewrites itself every morning. No human touches it.*
 
-- [Covid Vaccine in 2026 and Who Should Get the Covid Shot](https://www.healthsucks.com/covid-vaccine-in-2026-who-should-get-the-covid-shot-and-what-side-effects-are-normal)
-- [Covid vs Flu Symptoms in 2026 and How to Tell Which One You Have](https://www.healthsucks.com/covid-vs-flu-symptoms-in-2026-how-to-tell-which-one-you-have)
-- [Magnesium Gummies vs Capsules, Which Is Worth It?](https://www.healthsucks.com/are-magnesium-gummies-worth-it-or-are-magnesium-capsules-better)
+- [How Much Fiber Do I Need Per Day?](https://www.healthsucks.com/how-much-fiber-do-i-need-per-day)
+- [What Is the Mediterranean Diet? Foods and How to Start](https://www.healthsucks.com/start-mediterranean-diet-what-to-eat-how-much)
+- [Sustainable Weight Loss: A Plan That Lasts](https://www.healthsucks.com/best-healthy-sustainable-weight-loss)
 
-*Last synced: 19 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
+*Last synced: 20 Dec 2026 · [healthsucks.com](https://www.healthsucks.com) — health advice that admits when it's guessing.*
 <!-- LIVE:END -->
 
 ---
